@@ -1,0 +1,9 @@
+# Local GPU validation, 2026-11-28
+
+Environment: `.venv-thyroid`, Python 3.11; PyTorch 2.8.0+cu126, torchvision 0.23.0+cu126, CUDA runtime 12.6, NumPy 2.4.6, pandas 3.1.1, Pillow 13.0.0, scikit-learn 1.9.1, matplotlib 3.11.2, SciPy 1.17.1. `pip check` passed. Driver 621.40; RTX 3050 laptop GPU 4 GiB. Existing image-generation environment was inspected only (Python 3.11.9, PyTorch 2.11.0+cu130, torchvision 0.26.0+cu130).
+
+Loaded the existing training and validation manifests and batches. CUDA tensor allocation, FP16 autocast, loss, scaled backward, AdamW update and in-memory model/optimizer/scaler checkpoint roundtrip passed. One synthetic training step per batch size, using actual training images, is a smoke test rather than model training. No holdout was accessed. Peak PyTorch allocated/reserved MiB: batch 4: 56.2/68; batch 8: 97.4/122; batch 16: 175.8/224; batch 32: 335.7/448. GPU free memory fluctuates with other applications; these numbers are not a guarantee for sustained training. Recommend retaining configured batch 16, accumulation 1 and monitoring actual peak.
+
+The full train loop, disk checkpoint resume, and sustained GPU usage have not been validated. No model performance is inferred from smoke-test loss. Run files are created only when training is started. The dataset is exploratory; clinical labels and patient independence remain unverified.
+
+Full installed versions: cloudpickle 3.1.3, contourpy 1.3.3, cycler 0.12.1, filelock 4.2.4, fonttools 4.69.1, fsspec 2026.9.0, Jinja2 3.1.6, joblib 1.6.0, kiwisolver 1.5.1, MarkupSafe 3.0.3, matplotlib 3.11.2, mpmath 1.3.0, narwhals 2.29.0, networkx 3.6.1, numpy 2.4.6, packaging 26.4, pandas 3.1.1, pillow 13.0.0, pyparsing 3.3.3, python-dateutil 4.0.0, scikit-learn 1.9.1, scipy 1.17.1, sympy 1.14.0, threadpoolctl 3.8.0, torch 2.8.0+cu126, torchvision 0.23.0+cu126, typing_extensions 4.16.0, tzdata 2026.6.

@@ -1,0 +1,285 @@
+{
+  "results": {
+    "vit": {
+      "dimensions": 768,
+      "grouped_cv_auc": 0.7902405368184836,
+      "selection": {
+        "blocks__mode": "block",
+        "clf": "SVC()",
+        "clf__C": "1.0",
+        "clf__gamma": "scale"
+      },
+      "validation_auc": 0.8031136255736666,
+      "validation_threshold": -0.4505318563269869,
+      "threshold_note": "F1 selected on this validation set; optimistic; score uncalibrated",
+      "accuracy": 0.7229437229437229,
+      "balanced_accuracy": 0.7410982750435195,
+      "precision": 0.6033057851239669,
+      "recall_sensitivity": 0.8202247191011236,
+      "specificity": 0.6619718309859155,
+      "f1": 0.6952380952380952,
+      "confusion_matrix": [
+        [
+          188,
+          96
+        ],
+        [
+          32,
+          146
+        ]
+      ],
+      "runtime_seconds": 21.08,
+      "gpu_memory": "CPU classifier; see extraction log"
+    },
+    "swin": {
+      "dimensions": 768,
+      "grouped_cv_auc": 0.790239679521999,
+      "selection": {
+        "blocks__mode": "block",
+        "clf": "SVC()",
+        "clf__C": "1.0",
+        "clf__gamma": "scale"
+      },
+      "validation_auc": 0.785864060769109,
+      "validation_threshold": -0.6316422611743677,
+      "threshold_note": "F1 selected on this validation set; optimistic; score uncalibrated",
+      "accuracy": 0.6666666666666666,
+      "balanced_accuracy": 0.7058078809938282,
+      "precision": 0.5416666666666666,
+      "recall_sensitivity": 0.8764044943820225,
+      "specificity": 0.5352112676056338,
+      "f1": 0.6695278969957081,
+      "confusion_matrix": [
+        [
+          152,
+          132
+        ],
+        [
+          22,
+          156
+        ]
+      ],
+      "runtime_seconds": 20.63,
+      "gpu_memory": "CPU classifier; see extraction log"
+    },
+    "resnet": {
+      "dimensions": 2048,
+      "grouped_cv_auc": 0.7694781019044327,
+      "selection": {
+        "blocks__mode": "block",
+        "clf": "SVC()",
+        "clf__C": "1.0",
+        "clf__gamma": "scale"
+      },
+      "validation_auc": 0.7831539800601361,
+      "validation_threshold": -0.3418551220451815,
+      "threshold_note": "F1 selected on this validation set; optimistic; score uncalibrated",
+      "accuracy": 0.7229437229437229,
+      "balanced_accuracy": 0.7316624465896502,
+      "precision": 0.6116071428571429,
+      "recall_sensitivity": 0.7696629213483146,
+      "specificity": 0.6936619718309859,
+      "f1": 0.681592039800995,
+      "confusion_matrix": [
+        [
+          197,
+          87
+        ],
+        [
+          41,
+          137
+        ]
+      ],
+      "runtime_seconds": 89.14,
+      "gpu_memory": "CPU classifier; see extraction log"
+    },
+    "vit+swin": {
+      "dimensions": 1536,
+      "grouped_cv_auc": 0.8073712580723036,
+      "selection": {
+        "blocks__mode": "block",
+        "clf": "SVC()",
+        "clf__C": "1.0",
+        "clf__gamma": "scale"
+      },
+      "validation_auc": 0.8068919132774174,
+      "validation_threshold": -0.28044500520866295,
+      "threshold_note": "F1 selected on this validation set; optimistic; score uncalibrated",
+      "accuracy": 0.7424242424242424,
+      "balanced_accuracy": 0.7475075170121854,
+      "precision": 0.6372093023255814,
+      "recall_sensitivity": 0.7696629213483146,
+      "specificity": 0.7253521126760564,
+      "f1": 0.6972010178117048,
+      "confusion_matrix": [
+        [
+          206,
+          78
+        ],
+        [
+          41,
+          137
+        ]
+      ],
+      "runtime_seconds": 61.75,
+      "gpu_memory": "CPU classifier; see extraction log",
+      "paired_auc_difference_vs_training_cv_best_component": {
+        "reference": "vit",
+        "interval_95_percent": [
+          -0.01231438787562685,
+          0.020923380380900417
+        ],
+        "replicates": 200,
+        "unit": "known duplicate group, not patient"
+      }
+    },
+    "resnet+vit": {
+      "dimensions": 2816,
+      "grouped_cv_auc": 0.8022883643606076,
+      "selection": {
+        "blocks__mode": "block",
+        "clf": "LogisticRegression(max_iter=3000, random_state=42)",
+        "clf__C": "1.0"
+      },
+      "validation_auc": 0.8161892704541858,
+      "validation_threshold": -0.38127461075782776,
+      "threshold_note": "F1 selected on this validation set; optimistic; score uncalibrated",
+      "accuracy": 0.7727272727272727,
+      "balanced_accuracy": 0.7690101281848394,
+      "precision": 0.6871794871794872,
+      "recall_sensitivity": 0.7528089887640449,
+      "specificity": 0.7852112676056338,
+      "f1": 0.7184986595174263,
+      "confusion_matrix": [
+        [
+          223,
+          61
+        ],
+        [
+          44,
+          134
+        ]
+      ],
+      "runtime_seconds": 112.0,
+      "gpu_memory": "CPU classifier; see extraction log",
+      "paired_auc_difference_vs_training_cv_best_component": {
+        "reference": "vit",
+        "interval_95_percent": [
+          -0.005767341221980984,
+          0.03262352183684484
+        ],
+        "replicates": 200,
+        "unit": "known duplicate group, not patient"
+      }
+    },
+    "resnet+swin": {
+      "dimensions": 2816,
+      "grouped_cv_auc": 0.7963495629845441,
+      "selection": {
+        "blocks__mode": "block",
+        "clf": "SVC()",
+        "clf__C": "1.0",
+        "clf__gamma": "scale"
+      },
+      "validation_auc": 0.8083755341034974,
+      "validation_threshold": -0.2997302269585018,
+      "threshold_note": "F1 selected on this validation set; optimistic; score uncalibrated",
+      "accuracy": 0.7445887445887446,
+      "balanced_accuracy": 0.752413356543757,
+      "precision": 0.6363636363636364,
+      "recall_sensitivity": 0.7865168539325843,
+      "specificity": 0.7183098591549296,
+      "f1": 0.7035175879396985,
+      "confusion_matrix": [
+        [
+          204,
+          80
+        ],
+        [
+          38,
+          140
+        ]
+      ],
+      "runtime_seconds": 120.46,
+      "gpu_memory": "CPU classifier; see extraction log",
+      "paired_auc_difference_vs_training_cv_best_component": {
+        "reference": "swin",
+        "interval_95_percent": [
+          0.007423961641942512,
+          0.03544904765431831
+        ],
+        "replicates": 200,
+        "unit": "known duplicate group, not patient"
+      }
+    },
+    "resnet+vit+swin": {
+      "dimensions": 3584,
+      "grouped_cv_auc": 0.8103366294668575,
+      "selection": {
+        "blocks__mode": "block",
+        "clf": "LogisticRegression(max_iter=3000, random_state=42)",
+        "clf__C": "1.0"
+      },
+      "validation_auc": 0.8165255578414305,
+      "validation_threshold": -0.41427260637283325,
+      "threshold_note": "F1 selected on this validation set; optimistic; score uncalibrated",
+      "accuracy": 0.7640692640692641,
+      "balanced_accuracy": 0.7619678746637126,
+      "precision": 0.6733668341708543,
+      "recall_sensitivity": 0.7528089887640449,
+      "specificity": 0.7711267605633803,
+      "f1": 0.7108753315649867,
+      "confusion_matrix": [
+        [
+          219,
+          65
+        ],
+        [
+          44,
+          134
+        ]
+      ],
+      "runtime_seconds": 148.59,
+      "gpu_memory": "CPU classifier; see extraction log",
+      "paired_auc_difference_vs_training_cv_best_component": {
+        "reference": "vit",
+        "interval_95_percent": [
+          -0.006585194450490639,
+          0.03316714310220794
+        ],
+        "replicates": 200,
+        "unit": "known duplicate group, not patient"
+      }
+    }
+  },
+  "runtime_seconds": 579.4034566000009,
+  "resnet_extraction_performance": {
+    "train": {
+      "runtime_seconds": 32.46907939999801,
+      "gpu_peak_allocated_mib": 140.884765625,
+      "gpu_peak_reserved_mib": 184.0,
+      "device": "cuda"
+    },
+    "validation": {
+      "runtime_seconds": 7.127725999998802,
+      "gpu_peak_allocated_mib": 140.884765625,
+      "gpu_peak_reserved_mib": 184.0,
+      "device": "cuda"
+    }
+  },
+  "warning": "Validation used for threshold and comparison; duplicate-group bootstrap is not patient-level.",
+  "inputs": {
+    "swin": {
+      "train": "d0c846ad2ac5687831da08460afa7fb9257913c70be239bee6ff091277395ac4",
+      "validation": "10f375fe75a8779ba3d6bb152ffde4776fd7c69d7cf98d9dd0440243062d0091"
+    },
+    "vit": {
+      "train": "76b47b3ab7c6da924a009440d91a3d80a2941a65a3fc7ac5344ac8cc95d50a0e",
+      "validation": "f604a9d9fd263c185df4cc771f06922f12f998833b13e035f25b1eeca63206a3"
+    },
+    "resnet": {
+      "train": "a62458e67d14818a7ca368d3d04df907bc955945c25655608879cb0688ae0497",
+      "validation": "9c13259314cff97295319fd1d404a45702c78d6e2e523b7c57c42c26a7bd6f7d"
+    }
+  }
+}

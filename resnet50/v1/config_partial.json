@@ -1,0 +1,6 @@
+{
+  "seed": 42, "batch_size": 8, "epochs": 30, "patience": 5,
+  "learning_rate": 0.001, "backbone_learning_rate": 0.00001,
+  "weight_decay": 0.0001, "num_workers": 0, "amp": true,
+  "mode": "partial", "augmentation_degrees": 5
+}

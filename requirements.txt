@@ -1,0 +1,9 @@
+# Install PyTorch and torchvision separately using https://pytorch.org/get-started/locally/
+# so the build matches the target CPU or CUDA setup.
+# Remaining dependencies are pinned from the existing project environment.
+joblib==1.6.0
+matplotlib==3.11.2
+numpy==2.4.6
+pandas==3.1.1
+Pillow==13.0.0
+scikit-learn==1.9.1

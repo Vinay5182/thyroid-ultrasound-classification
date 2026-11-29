@@ -1,0 +1,107 @@
+# Python environments and caches
+.venv-thyroid/
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+secrets.*
+credentials.*
+
+# Raw, private, and manually supplied data (kept locally only)
+archive.zip
+manual_testing_data/
+raw_data/
+data/raw/
+data/external/
+data_validation/duplicate_review/
+*contact*sheet*
+*contact_sheet*
+
+# Dataset manifests, splits, and individual prediction exports
+**/*manifest*.csv
+**/train.csv
+**/validation.csv
+**/*holdout*.csv
+**/*eligible*.csv
+**/*excluded*.csv
+**/*predictions*.csv
+**/*prediction*.csv
+
+# Model checkpoints, pretrained downloads, and serialized artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.keras
+*.tflite
+*.safetensors
+*.bin
+*.joblib
+*.pkl
+*.pickle
+
+# Feature stores and large experiment artifacts
+*.npz
+*.npz.*
+*.npy
+*.npy.*
+*.feather
+*.parquet
+*.hdf5
+**/features/
+**/*_features/
+**/cache/
+**/caches/
+**/artifacts/
+**/checkpoints/
+**/tensorboard/
+**/wandb/
+wandb/
+mlruns/
+
+# Generated experiment media
+**/runs/**/loss.png
+**/runs/**/confusion_matrix*.png
+**/runs/**/roc*.png
+**/runs/**/pr*.png
+
+# Notebook outputs and local audit material include machine-specific paths
+*.ipynb
+project_audit/
+data_validation/
+
+# Temporary / editor / OS files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Locally generated batch outputs
+model_testing/output*/
+model_testing/*_output.csv
+
+# Superseded/local investigation material; preserved locally only
+04_Inspect_Drive_Candidates.py
+requirements-proposed.txt

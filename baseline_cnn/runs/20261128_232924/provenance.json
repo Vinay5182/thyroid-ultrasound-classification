@@ -1,0 +1,22 @@
+{
+  "config": {
+    "seed": 42,
+    "resolution": 224,
+    "batch_size": 16,
+    "gradient_accumulation": 1,
+    "epochs": 30,
+    "patience": 5,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "num_workers": 0,
+    "amp": true,
+    "class_weighted": true,
+    "augment_train": true
+  },
+  "train_sha256": "52511c9186eb07f426c083c8b73f47fe8a2de43fc8a49012b6afc0a85678bca2",
+  "validation_sha256": "90246658bc569a6bb14388159bdc913458a421b762d70801fd8836171af00c0e",
+  "archive_sha256": "d4aa1a1f075e6711a57788559a66a0e252563c5af20db7b9692a4685230b7bb2",
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6",
+  "seed": 42
+}

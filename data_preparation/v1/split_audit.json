@@ -1,0 +1,95 @@
+{
+  "version": "v1",
+  "archive_sha256": "d4aa1a1f075e6711a57788559a66a0e252563c5af20db7b9692a4685230b7bb2",
+  "input_manifest_sha256": "d68516766f36faace45f5738ddff906cd7eec0030afccdb72b27a24b446b7858",
+  "seed": 42,
+  "algorithm": "StratifiedGroupKFold 20 shuffled folds; first 14 train, next 3 validation, final 3 internal holdout",
+  "development_cv": "5-fold StratifiedGroupKFold on train+validation only; recompute class weights within each training fold",
+  "development_cv_summary": [
+    {
+      "train": 2094,
+      "validation": 524,
+      "validation_class_counts": {
+        "0": 320,
+        "1": 204
+      }
+    },
+    {
+      "train": 2094,
+      "validation": 524,
+      "validation_class_counts": {
+        "0": 320,
+        "1": 204
+      }
+    },
+    {
+      "train": 2094,
+      "validation": 524,
+      "validation_class_counts": {
+        "0": 320,
+        "1": 204
+      }
+    },
+    {
+      "train": 2095,
+      "validation": 523,
+      "validation_class_counts": {
+        "0": 320,
+        "1": 203
+      }
+    },
+    {
+      "train": 2095,
+      "validation": 523,
+      "validation_class_counts": {
+        "0": 320,
+        "1": 203
+      }
+    }
+  ],
+  "excluded_count": 36,
+  "eligible_count": 3079,
+  "partitions": {
+    "train": {
+      "count": 2156,
+      "class_counts": {
+        "0": 1316,
+        "1": 840
+      }
+    },
+    "validation": {
+      "count": 462,
+      "class_counts": {
+        "0": 284,
+        "1": 178
+      }
+    },
+    "internal_holdout": {
+      "count": 461,
+      "class_counts": {
+        "0": 283,
+        "1": 178
+      }
+    }
+  },
+  "overlaps": {
+    "train vs validation: sample_id": 0,
+    "train vs validation: sha256": 0,
+    "train vs validation: duplicate_group_id": 0,
+    "train vs internal_holdout: sample_id": 0,
+    "train vs internal_holdout: sha256": 0,
+    "train vs internal_holdout: duplicate_group_id": 0,
+    "validation vs internal_holdout: sample_id": 0,
+    "validation vs internal_holdout: sha256": 0,
+    "validation vs internal_holdout: duplicate_group_id": 0
+  },
+  "training_class_weights": {
+    "0": 0.8191489361702128,
+    "1": 1.2833333333333334
+  },
+  "python": "3.13.5",
+  "numpy": "2.4.6",
+  "pandas": "3.0.3",
+  "scikit_learn": "1.9.0",
+  "limitation": "Patient IDs and clinical label provenance unknown; holdout is internal and exploratory."
+}

@@ -1,0 +1,3 @@
+# Future fusion design
+
+After separate baselines, align Swin and ViT feature records by verified sample IDs, image hashes, labels and duplicate groups. Concatenate the frozen features inside grouped training folds; fit scaling, dimensionality reduction and classifier only on each training fold. Use nested grouped CV for selection where practical, then compare on validation with prespecified metrics and threshold policy. Do not fit fusion, scaling or threshold on the internal holdout. Repeat with matched folds and report uncertainty; unknown patient overlap and repeated validation use remain limitations. Fusion is a hypothesis, not evidence of improvement.

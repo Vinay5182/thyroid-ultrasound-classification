@@ -1,0 +1,24 @@
+{
+  "config": {
+    "seed": 42,
+    "batch_size": 8,
+    "epochs": 30,
+    "patience": 5,
+    "learning_rate": 0.001,
+    "backbone_learning_rate": 1e-05,
+    "weight_decay": 0.0001,
+    "num_workers": 0,
+    "amp": true,
+    "mode": "head",
+    "augmentation_degrees": 5
+  },
+  "weight_name": "ResNet50_Weights.IMAGENET1K_V2",
+  "weights_url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+  "weights_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+  "transform": "ImageClassification(\n    crop_size=[224]\n    resize_size=[232]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+  "archive_sha256": "d4aa1a1f075e6711a57788559a66a0e252563c5af20db7b9692a4685230b7bb2",
+  "train_sha256": "52511c9186eb07f426c083c8b73f47fe8a2de43fc8a49012b6afc0a85678bca2",
+  "validation_sha256": "90246658bc569a6bb14388159bdc913458a421b762d70801fd8836171af00c0e",
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6"
+}
